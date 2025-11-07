@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: 'Poppins', sans-serif;  
+}
+
+body {
+    background-color: #ecf0f3; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.container {
+    background-color: #ecf0f3;
+    padding: 25px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 400px;
+    color: #555; 
+    box-shadow: 12px 12px 20px #cbced1,
+                -12px -12px 20px #ffffff;
+}
+
+.container .search {
+    width: 100%;
+    display: flex; 
+    align-items: center;
+    border-radius: 10px;
+    padding: 5px;
+    box-shadow: inset 6px 6px 10px #cbced1,
+                inset -6px -6px 10px #ffffff;
+}
+
+.container .search > i {
+    color: #888;
+    font-size: 20px;
+    padding-left: 15px;
+}
+
+.container .search input {
+    flex-grow: 1; 
+    height: 40px;
+    background-color: transparent;
+    outline: none;
+    font-size: 18px;
+    color: #555;
+    font-weight: 500;
+    padding: 0 15px;
+    border: none;
+}
+
+.container .search input::placeholder {
+    color: #aaa;
+    text-transform: capitalize;
+    font-weight: 300;
+}
+
+.container .search .search-btn,
+.container .search .mic-btn,
+.container .search .lang-btn { 
+    width: 45px;
+    height: 40px;
+    background-color: #ecf0f3;
+    border: none;
+    color: #666;
+    font-size: 18px; 
+    cursor: pointer;
+    border-radius: 10px;
+    margin-right: 5px;
+    box-shadow: 6px 6px 10px #cbced1,
+                -6px -6px 10px #ffffff;
+    transition: all 0.2s ease-in-out;
+    
+}
+
+.container .search .lang-btn {
+    font-weight: 600;
+    font-size: 16px; 
+    color: #007bff; 
+}
+
+.container .search .search-btn {
+    margin-right: 2px; 
+}
+
+
+.container .search .search-btn:hover,
+.container .search .mic-btn:hover,
+.container .search .lang-btn:hover {
+    color: #007bff; 
+}
+
+.container .search .search-btn:active,
+.container .search .mic-btn:active,
+.container .search .lang-btn:active {
+    box-shadow: inset 6px 6px 10px #cbced1,
+                inset -6px -6px 10px #ffffff;
+}
+
+.container .search .mic-btn.is-recording {
+    box-shadow: inset 6px 6px 10px #cbced1,
+                inset -6px -6px 10px #ffffff;
+    color: #e63946; 
+}
+
+.landing {
+    margin-top: 30px;
+    margin-bottom: 20px;
+    display: none; 
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.landing img { 
+   width: 170px; 
+   margin-top: 15px; 
+   filter: drop-shadow(5px 5px 10px #cbced1); 
+}
+.landing h1.temp {
+   text-align: center;
+   font-weight: 600; 
+   font-size: 60px; 
+   margin-top: 10px; 
+   color: #333; 
+}
+.landing h2.name { 
+   text-align: center; 
+   font-weight: 400; 
+   font-size: 35px; 
+   margin-top: -5px; 
+   color: #777; 
+}
+.details { 
+    display: none; 
+    justify-content: center; 
+    margin-top: 40px; 
+}
+.details .extra-details {
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    width: 100%; }
+.details .humidity, .details .wind { 
+    display: flex; 
+    align-items: center; 
+}
+.details .humidity i, .details .wind i { 
+    font-size: 30px; 
+    margin-right: 15px; 
+    color: #007bff; 
+}
+.details .info-humidity span, .details .info-wind span { 
+    font-size: 26px; 
+    font-weight: 600; 
+    display: block; 
+    color: #333; 
+}
+.details .info-humidity p, .details .info-wind p { 
+    font-size: 14px; 
+    font-weight: 400; 
+    color: #777;
+}
+
+
+@media (max-width: 400px) {
+    .container { 
+        padding: 20px; 
+        box-shadow: 8px 8px 15px #cbced1,
+         -8px -8px 15px #ffffff; 
+    }
+    .container .search { 
+        padding: 2px; 
+    }
+    .container .search input {
+         font-size: 16px;
+         padding: 0 10px; 
+    }
+    .container .search > i {
+         font-size: 18px; 
+         padding-left: 12px; 
+    }
+
+    .container .search .search-btn,
+    .container .search .mic-btn,
+    .container .search .lang-btn {
+        width: 40px;
+        font-size: 16px;
+        box-shadow: 4px 4px 8px #cbced1,
+                    -4px -4px 8px #ffffff;
+    }
+    
+    .container .search .search-btn:active,
+    .container .search .mic-btn:active,
+    .container .search .lang-btn:active,
+    .container .search .mic-btn.is-recording {
+        box-shadow: inset 4px 4px 8px #cbced1,
+                    inset -4px -4px 8px #ffffff;
+    }
+
+    .landing h1.temp { 
+        font-size: 50px; 
+    }
+    .landing h2.name { 
+        font-size: 32px; 
+    }
+    .landing img {
+         width: 140px; 
+    }
+    .details .extra-details { 
+        flex-direction: column; 
+        align-items: center; 
+        gap: 30px; 
+    }
+}
